@@ -1,0 +1,5 @@
+{
+  "name": "IOPAINT Web - Watermark Remover",
+  "description": "A privacy-first, in-browser watermark removal tool powered by the LaMa AI model using ONNX Runtime.",
+  "requestFramePermissions": []
+}
